@@ -208,9 +208,9 @@ MonoBehaviour:
   m_GameObject: {fileID: 4978210630323172001}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 2aa90540a936bc94b8a2f2408856ecfd, type: 3}
+  m_Script: {fileID: 11500000, guid: fbf1a9900430f5546a8b4de25c5ed7da, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::PlayerManager
+  m_EditorClassIdentifier: Abyss.General.Runtime::PlayerManager
 --- !u!114 &-2570242563102515045
 MonoBehaviour:
   m_ObjectHideFlags: 0
