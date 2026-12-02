@@ -1,6 +1,6 @@
 {
   "dependencies": {
-    "com.abyss.packages": "file:E:/Git docs/AbyssToolKitUnity",
+    "com.abyss.packages": "https://github.com/Abyssjac/AbyssToolKitUnity.git#1.0.1",
     "com.coplaydev.unity-mcp": "https://github.com/CoplayDev/unity-mcp.git?path=/MCPForUnity#main",
     "com.unity.ai.assistant": "2.7.0-pre.3",
     "com.unity.ai.inference": "2.6.1",
